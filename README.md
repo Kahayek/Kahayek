@@ -1,7 +1,5 @@
 <br>
 
-<img align="right" src="girll.png" width="200" alt="" />
-
 **kahay**
 
 <samp>
