@@ -1,9 +1,12 @@
-<div align="center">
+<br>
 
+<img align="right" src="girll.png" width="200" alt="" />
 
-# Kahay
+**kahay**
 
-Hello. i'm back kinda.
+<samp>
+hi. i put random projects and half-finished ideas here.<br>
+some of it works.
+</samp>
 
-
-</div>
+<br clear="both" />
